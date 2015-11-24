@@ -1,6 +1,7 @@
 * Write a method that returns the argument candidates of the predicate using the higher-order pruning. Create a wiki page called Semantic Role Labeling and post your answer.
 
-public List<NLPNode> getArgumentCandidateList(NLPNode[] nodes, int predicateID)
+{
+    public List<NLPNode> getArgumentCandidateList(NLPNode[] nodes, int predicateID)
 
     {
         // TODO: return argument candidates using the higher-order pruning.
@@ -16,3 +17,4 @@ public List<NLPNode> getArgumentCandidateList(NLPNode[] nodes, int predicateID)
 
         return list;
     }
+}
